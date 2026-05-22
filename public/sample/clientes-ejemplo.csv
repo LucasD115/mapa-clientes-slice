@@ -1,0 +1,13 @@
+id_cliente,nombre_cliente,direccion,localidad,partido,provincia,codigo_postal,vendedor,telefono,email,observaciones,latitud,longitud
+C001,Ferretería El Tornillo,Av. Rivadavia 5000,Caballito,CABA,Ciudad Autónoma de Buenos Aires,1424,Juan Pérez,+5491145678901,ventas@eltornillo.com.ar,Cliente desde 2018,-34.6184,-58.4445
+C002,Distribuidora Norte,Av. Maipú 3200,Olivos,Vicente López,Buenos Aires,1636,María Gómez,+5491156781234,info@distnorte.com.ar,Pedidos quincenales,-34.5095,-58.4848
+C003,Almacén San Justo,Av. Brigadier J.M. de Rosas 4500,San Justo,La Matanza,Buenos Aires,1754,Carlos Ruiz,+5491134567890,,,-34.6750,-58.5550
+C004,Kiosco La Esquina,Hipólito Yrigoyen 1200,Lomas de Zamora,Lomas de Zamora,Buenos Aires,1832,Juan Pérez,,kiosco.laesquina@gmail.com,,-34.7625,-58.4060
+C005,Supermercado Pilar,Av. Caamaño 1500,Pilar,Pilar,Buenos Aires,1629,María Gómez,+5491167891234,,,-34.4583,-58.9117
+C006,Comercio Mar del Plata,Av. Colón 2500,Mar del Plata,General Pueyrredón,Buenos Aires,7600,Carlos Ruiz,+542234567890,,,-38.0023,-57.5575
+C007,Mayorista Córdoba Centro,Av. Colón 350,Córdoba,Capital,Córdoba,5000,Laura Díaz,+543514567890,mayorista@cordobacentro.com.ar,,,-31.4135,-64.1811
+C008,Tienda Quilmes,Mitre 700,Quilmes,Quilmes,Buenos Aires,1878,Juan Pérez,,,,-34.7203,-58.2540
+C009,Bazar Morón,Av. Rivadavia 17500,Morón,Morón,Buenos Aires,1708,María Gómez,+5491167823456,,,-34.6499,-58.6196
+C010,Despensa Tigre,Cazón 1500,Tigre,Tigre,Buenos Aires,1648,Carlos Ruiz,,,,-34.4263,-58.5797
+C011,Cliente sin coords,Belgrano 1234,La Plata,La Plata,Buenos Aires,1900,Laura Díaz,,,Geocodifica por dirección,,
+C012,Distribuidora Mendoza,Av. San Martín 1200,Mendoza,Capital,Mendoza,5500,Laura Díaz,+542614567890,,,-32.8895,-68.8458

@@ -1,0 +1,28 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Cache local del script de pregeocoding (1+MB de queries de Nominatim)
+scripts/.cache/
+
+# Reporte XLSX derivado (regenerable con scripts/build-report.mjs)
+public/data/clientes-report.xlsx
+
+# Scripts internos de verificación con puppeteer
+verify/
+
+# Vercel
+.vercel/
+
+# Claude Code personal settings
+.claude/
+
+# TypeScript incremental build artifact
+tsconfig.tsbuildinfo
+*.tsbuildinfo
